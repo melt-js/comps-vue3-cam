@@ -1,0 +1,13 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-cam",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Cam",
+  "assetsLibrary": "MeltCompsVue3CamMaterial",
+  "components": [
+    "CamToolpathPreview"
+  ],
+  "material": "998c006e44007cf3/material.js",
+  "hel": "998c006e44007cf3/hel.js",
+  "umd": "998c006e44007cf3/umd.js"
+}
